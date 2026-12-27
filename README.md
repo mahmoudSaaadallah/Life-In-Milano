@@ -4,6 +4,20 @@
 
 دليل بالعربي للطلاب الدوليين في جامعة ميلانو بيكوكا، مع تركيز على ماجستير الذكاء الاصطناعي للعلوم والتكنولوجيا (AI4ST) ودفعة 2026/27. لو بتجهّز للسفر، ابدأ بقائمة الوصول. لو بتدور على خدمة، اكتب اسمها أو كود المقرر في البحث وافتح «التفاصيل» عشان تعرف الخطوة الجاية ومين تراسله.
 
+## تثبيت الدليل على الموبايل
+
+1. افتح [دليل ميلانو](https://mahmoudsaaadallah.github.io/Life-In-Milano/) في Chrome على أندرويد وأنت متصل بالإنترنت.
+2. من قائمة Chrome اختار **إضافة إلى الشاشة الرئيسية** ثم **تثبيت**. لو ظهر زر **تثبيت التطبيق** داخل قائمة الدليل، تقدر تستخدمه مباشرة.
+3. قبل ما تفصل الإنترنت، اتأكد إن رسالة جاهزية الدليل ولائحة المنحة ظهرت في آخر الصفحة. جرّب فتح التطبيق تاني في وضع الطيران.
+
+تقدر تبحث وتفتح التفاصيل وتستخدم المفضلة وقائمة الوصول وتنزّل لائحة المنحة بدون إنترنت. المواقع الخارجية وإرسال الإيميلات محتاجين اتصال. لو مسحت بيانات الموقع أو الجهاز حذف النسخة المحفوظة لتوفير مساحة، افتح الدليل تاني وأنت متصل.
+
+## Installed app and updates
+
+After GitHub Pages finishes a deployment, the next online launch requests the latest guide. An open app also checks when it comes back into view, reconnects, and every five minutes while visible. It waits for an active search or detail panel to close before refreshing. A failed download leaves the last complete guide available.
+
+Keep `index.html`, `manifest.webmanifest`, `sw.js` and `icons/` together under the same project path for installation. The service worker uses HTTP revision headers, so updating the HTML does not require a manual cache version change. The standalone HTML download still works without the PWA files.
+
 ## What’s inside
 
 | Section | What you can do |
