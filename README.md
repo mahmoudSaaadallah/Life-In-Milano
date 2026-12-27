@@ -1,5 +1,34 @@
 # Life in Milano · دليل ميلانو
 
+[**افتح الدليل بالعربي**](https://mahmoudsaaadallah.github.io/Life-In-Milano/) · [إيميلات الجامعة](https://mahmoudsaaadallah.github.io/Life-In-Milano/#mail) · [خطوات الوصول](https://mahmoudsaaadallah.github.io/Life-In-Milano/#arrival) · [منحة DSU](https://mahmoudsaaadallah.github.io/Life-In-Milano/#grant)
+
 دليل بالعربي للطلاب الدوليين في جامعة ميلانو بيكوكا، مع تركيز على ماجستير الذكاء الاصطناعي للعلوم والتكنولوجيا (AI4ST) ودفعة 2026/27. لو بتجهّز للسفر، ابدأ بقائمة الوصول. لو بتدور على خدمة، اكتب اسمها أو كود المقرر في البحث وافتح «التفاصيل» عشان تعرف الخطوة الجاية ومين تراسله.
 
-An Arabic student guide to Milan for the 2026/27 AI4ST cohort at the University of Milano-Bicocca. It brings together study resources, DSU scholarship information, university contacts and practical steps for settling in Milan.
+## What’s inside
+
+| Section | What you can do |
+| --- | --- |
+| [Study and exams](https://mahmoudsaaadallah.github.io/Life-In-Milano/#study) | Find enrolment services, lecture schedules, exam registration and 17 first-year AI4ST course pages. |
+| [Scholarships and fees](https://mahmoudsaaadallah.github.io/Life-In-Milano/#grant) | Find DSU results, lease documentation, ISEE guidance and a downloadable English copy of the 2026/27 call. |
+| [Arrival checklist](https://mahmoudsaaadallah.github.io/Life-In-Milano/#arrival) | Track 10 steps covering travel, residence permits, housing, healthcare and campus life. |
+| [University contacts](https://mahmoudsaaadallah.github.io/Life-In-Milano/#mail) | Choose among 19 contacts by topic, check the source and adapt an English email draft before sending. |
+| [Saved items](https://mahmoudsaaadallah.github.io/Life-In-Milano/#saved) | Bookmark services and email addresses for quick access. |
+
+The directory covers **110 resources in 10 categories**. Search in Arabic, English or Italian. Press `/` to focus search and `Esc` to close a detail panel.
+
+## Use it offline
+
+1. [Download the standalone HTML file](https://github.com/mahmoudSaaadallah/Life-In-Milano/raw/refs/heads/gh-pages/index.html) and save it as `index.html`.
+2. Open the file in a modern browser. The guide, artwork, font, icons and scholarship PDF are embedded. External services require an internet connection.
+
+Bookmarks and checklist progress stay in your browser’s local storage. They do not sync between devices or between the downloaded file and the hosted site. Clearing site data can remove them. Email links open drafts for you to review.
+
+## Publishing and updates
+
+GitHub Pages serves `index.html` from the root of the `gh-pages` branch. Keep that branch available while it is the publication source. The empty `.nojekyll` file keeps deployment static. There is no package installation or build step for visitors. When updating the guide, keep the filename, check the course year and deadlines, and test search, bookmarks, email drafts and the PDF download.
+
+## Sources and credits
+
+This is an independent student guide. Confirm deadlines and eligibility with [Milano-Bicocca](https://www.unimib.it/), the [AI4ST programme](https://elearning.unimib.it/course/index.php?categoryid=9164) and the [official DSU notices](https://www.unimib.it/studiare/servizi-studenti-e-laureati/diritto-allo-studio-contribuzione-studentesca-150-ore/benefici-diritto-allo-studio). The embedded scholarship call is a snapshot for 2026/27.
+
+The guide uses the [Alexandria font](https://fonts.google.com/specimen/Alexandria) and [Lucide icons](https://lucide.dev/). Their license notices are included in the HTML. The Milan illustration was generated with OpenAI’s image generation tool.
