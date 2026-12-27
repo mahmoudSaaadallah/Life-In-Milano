@@ -18,14 +18,14 @@ The directory covers **110 resources in 10 categories**. Search in Arabic, Engli
 
 ## Use it offline
 
-1. [Download the standalone HTML file](https://github.com/mahmoudSaaadallah/Life-In-Milano/raw/refs/heads/gh-pages/index.html) and save it as `index.html`.
+1. [Download the standalone HTML file](https://github.com/mahmoudSaaadallah/Life-In-Milano/raw/refs/heads/main/index.html) and save it as `index.html`.
 2. Open the file in a modern browser. The guide, artwork, font, icons and scholarship PDF are embedded. External services require an internet connection.
 
 Bookmarks and checklist progress stay in your browser’s local storage. They do not sync between devices or between the downloaded file and the hosted site. Clearing site data can remove them. Email links open drafts for you to review.
 
 ## Publishing and updates
 
-GitHub Pages serves `index.html` from the root of the `gh-pages` branch. Keep that branch available while it is the publication source. The empty `.nojekyll` file keeps deployment static. There is no package installation or build step for visitors. When updating the guide, keep the filename, check the course year and deadlines, and test search, bookmarks, email drafts and the PDF download.
+GitHub Pages serves `index.html` from the root of `main`. Merge a pull request into `main` to publish the changes automatically. Follow the deployment in [GitHub Actions](https://github.com/mahmoudSaaadallah/Life-In-Milano/actions). The empty `.nojekyll` file keeps deployment static. There is no package installation or build step for visitors. When updating the guide, keep the filename, check the course year and deadlines, and test search, bookmarks, email drafts and the PDF download.
 
 ## Sources and credits
 
