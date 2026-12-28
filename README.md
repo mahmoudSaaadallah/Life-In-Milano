@@ -15,7 +15,9 @@
 
 1. افتح [دليل ميلانو](https://mahmoudsaaadallah.github.io/Life-In-Milano/) في Chrome على أندرويد وأنت متصل بالإنترنت.
 2. من قائمة Chrome اختار **إضافة إلى الشاشة الرئيسية** ثم **تثبيت**. لو ظهر زر **تثبيت التطبيق** داخل قائمة الدليل، تقدر تستخدمه مباشرة.
-3. قبل ما تفصل الإنترنت، اتأكد إن رسالة جاهزية الدليل ولائحة المنحة ظهرت في آخر الصفحة. جرّب فتح التطبيق تاني في وضع الطيران.
+3. قبل ما تفصل الإنترنت، اتأكد إن رسالة الجاهزية في آخر الصفحة بتذكر خطة الماستر ولائحة المنحة. جرّب فتح التطبيق تاني في وضع الطيران.
+
+من [قسم الدراسة](https://mahmoudsaaadallah.github.io/Life-In-Milano/#study) ابحث عن **Study Manifesto** واضغط «فتح PDF أوفلاين» لعرض خطة الماستر بالإنجليزي لسنة 2026/27. لو عايز تحفظ الملف على جهازك أو المتصفح مبيفتحش ملفات PDF، اختار «التفاصيل» ثم «تنزيل PDF». هتلاقي نفس الاختيارات في تفاصيل مقررات السنة الأولى.
 
 تقدر تبحث وتفتح التفاصيل وتستخدم المفضلة وقائمة الوصول وتنزّل لائحة المنحة بدون إنترنت. المواقع الخارجية وإرسال الإيميلات محتاجين اتصال. لو مسحت بيانات الموقع أو الجهاز حذف النسخة المحفوظة لتوفير مساحة، افتح الدليل تاني وأنت متصل.
 
@@ -41,7 +43,7 @@ The main directory covers **110 resources in 10 categories**. Its search also in
 ## Use it offline
 
 1. [Download the standalone HTML file](https://github.com/mahmoudSaaadallah/Life-In-Milano/raw/refs/heads/main/index.html) and save it as `index.html`.
-2. Open the file in a modern browser. The guide, artwork, font, icons and scholarship PDF are embedded. External services require an internet connection.
+2. Open the file in a modern browser. The guide, artwork, font, icons, scholarship PDF and AI4ST Study Manifesto PDF are embedded. External services require an internet connection.
 
 The Italian catalogue, study plan and phrasebook are embedded in the guide. Linked lessons, videos and Drive files are hosted externally. Bookmarks, study progress and checklist entries stay in your browser’s local storage. They do not sync between devices or between the downloaded file and the hosted site. Clearing site data can remove them. Email links open drafts for you to review.
 
@@ -51,6 +53,6 @@ GitHub Pages serves `index.html` from the root of `main`. Merge a pull request i
 
 ## Sources and credits
 
-This is an independent student guide. Confirm deadlines and eligibility with [Milano-Bicocca](https://www.unimib.it/), the [AI4ST programme](https://elearning.unimib.it/course/index.php?categoryid=9164) and the [official DSU notices](https://www.unimib.it/studiare/servizi-studenti-e-laureati/diritto-allo-studio-contribuzione-studentesca-150-ore/benefici-diritto-allo-studio). The embedded scholarship call is a snapshot for 2026/27.
+This is an independent student guide. Confirm deadlines and eligibility with [Milano-Bicocca](https://www.unimib.it/), the [AI4ST programme](https://elearning.unimib.it/course/index.php?categoryid=9164) and the [official DSU notices](https://www.unimib.it/studiare/servizi-studenti-e-laureati/diritto-allo-studio-contribuzione-studentesca-150-ore/benefici-diritto-allo-studio). The embedded scholarship call and [English AI4ST Study Manifesto](https://elearning.unimib.it/pluginfile.php/1349815/mod_page/content/13/Study%20Manifesto%20LM-AI4ST%20A.Y.%202026-2027%20%28English%29.pdf) are snapshots for 2026/27. Check both official sources and refresh the embedded PDFs when updating the academic year.
 
 The guide uses the [Alexandria font](https://fonts.google.com/specimen/Alexandria) and [Lucide icons](https://lucide.dev/). Their license notices are included in the HTML. The Milan illustration was generated with OpenAI’s image generation tool.
