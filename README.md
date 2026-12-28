@@ -4,6 +4,13 @@
 
 دليل بالعربي للطلاب الدوليين في جامعة ميلانو بيكوكا، مع تركيز على ماجستير الذكاء الاصطناعي للعلوم والتكنولوجيا (AI4ST) ودفعة 2026/27. لو بتجهّز للسفر، ابدأ بقائمة الوصول. لو بتدور على خدمة، اكتب اسمها أو كود المقرر في البحث وافتح «التفاصيل» عشان تعرف الخطوة الجاية ومين تراسله.
 
+## [تعلّم الإيطالية](https://mahmoudsaaadallah.github.io/Life-In-Milano/#learn)
+
+- [المصادر](https://mahmoudsaaadallah.github.io/Life-In-Milano/#resources) فيها ٤٤ مصدر، من كورسات للمبتدئين وشرح بالعربي لمدارس في ميلانو. اختار «مجاني» من فلتر التكلفة، وحدّد المستوى ولغة الشرح. افتح التفاصيل عشان تعرف تستخدم كل مصدر إزاي وسجّل تقدّمك يدويًا.
+- [خطة اليوم](https://mahmoudsaaadallah.github.io/Life-In-Milano/#plan) فيها ٥ أنشطة مجموعها ساعة، ومعاهم جلستين محادثة في الأسبوع. الأنشطة اليومية بتتجدّد مع بداية اليوم بتوقيت جهازك، والمحادثة بتتجدّد يوم الاثنين.
+- [جمل ميلانو](https://mahmoudsaaadallah.github.io/Life-In-Milano/#phrases) فيها ٦٨ جملة مترجمة في ١١ موقف. جرّب تبحث عن «عقد مسجل» أو «ricevuta». تقدر تحفظ الجملة في المفضلة وتنسخ الإيطالي حتى لو مفيش إنترنت.
+- [مكتبة الدرايف](https://mahmoudsaaadallah.github.io/Life-In-Milano/#library) بتجمع روابط ٩ ملفات ومجلد واحد. فتح الكتب والفيديوهات والكورسات الخارجية محتاج إنترنت وصلاحية وصول. لو محتاج كتاب أوفلاين، اختار «إتاحة بلا إنترنت» من تطبيق Drive لو الاختيار متاح.
+
 ## تثبيت الدليل على الموبايل
 
 1. افتح [دليل ميلانو](https://mahmoudsaaadallah.github.io/Life-In-Milano/) في Chrome على أندرويد وأنت متصل بالإنترنت.
@@ -26,16 +33,17 @@ Keep `index.html`, `manifest.webmanifest`, `sw.js` and `icons/` together under t
 | [Scholarships and fees](https://mahmoudsaaadallah.github.io/Life-In-Milano/#grant) | Find DSU results, lease documentation, ISEE guidance and a downloadable English copy of the 2026/27 call. |
 | [Arrival checklist](https://mahmoudsaaadallah.github.io/Life-In-Milano/#arrival) | Track 10 steps covering travel, residence permits, housing, healthcare and campus life. |
 | [University contacts](https://mahmoudsaaadallah.github.io/Life-In-Milano/#mail) | Choose among 19 contacts by topic, check the source and adapt an English email draft before sending. |
-| [Saved items](https://mahmoudsaaadallah.github.io/Life-In-Milano/#saved) | Bookmark services and email addresses for quick access. |
+| [Italian](https://mahmoudsaaadallah.github.io/Life-In-Milano/#learn) | Filter 44 resources, track study sessions, browse the Drive collection and copy 68 Italian phrases with Arabic translations. |
+| [Saved items](https://mahmoudsaaadallah.github.io/Life-In-Milano/#saved) | Bookmark services, contacts, learning resources, phrases and book links. |
 
-The directory covers **110 resources in 10 categories**. Search in Arabic, English or Italian. Press `/` to focus search and `Esc` to close a detail panel.
+The main directory covers **110 resources in 10 categories**. Its search also includes contacts and the Italian section. Search in Arabic, English or Italian. Press `/` to focus search and `Esc` to close a detail panel.
 
 ## Use it offline
 
 1. [Download the standalone HTML file](https://github.com/mahmoudSaaadallah/Life-In-Milano/raw/refs/heads/main/index.html) and save it as `index.html`.
 2. Open the file in a modern browser. The guide, artwork, font, icons and scholarship PDF are embedded. External services require an internet connection.
 
-Bookmarks and checklist progress stay in your browser’s local storage. They do not sync between devices or between the downloaded file and the hosted site. Clearing site data can remove them. Email links open drafts for you to review.
+The Italian catalogue, study plan and phrasebook are embedded in the guide. Linked lessons, videos and Drive files are hosted externally. Bookmarks, study progress and checklist entries stay in your browser’s local storage. They do not sync between devices or between the downloaded file and the hosted site. Clearing site data can remove them. Email links open drafts for you to review.
 
 ## Publishing and updates
 
